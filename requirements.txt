@@ -1,0 +1,12 @@
+# --- Moteur de calcul (AMD GPU WSL) ---
+tensorflow-cpu==2.10.0
+tensorflow-directml-plugin
+numpy<1.24
+
+# --- Outils de visualisation et Data Science ---
+matplotlib
+seaborn
+opencv-python
+pillow
+scikit-learn
+ipykernel
